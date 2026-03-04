@@ -1,0 +1,5 @@
+target/
+_bin/
+_unity-debug-src/
+extension.wasm
+.claude/
